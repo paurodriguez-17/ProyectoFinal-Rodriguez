@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "nombre": "Alimento Premium Razas Medianas 15kg",
+        "categoria": "Alimento",
+        "precio": 48999,
+        "stock": 20,
+        "img": "https://images.pexels.com/photos/3299900/pexels-photo-3299900.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+        "id": 2,
+        "nombre": "Alimento Cachorro 3kg",
+        "categoria": "Alimento",
+        "precio": 10999,
+        "stock": 35,
+        "img": "https://images.pexels.com/photos/5731864/pexels-photo-5731864.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+        "id": 3,
+        "nombre": "Hueso de Goma XL",
+        "categoria": "Juguetes",
+        "precio": 3999,
+        "stock": 50,
+        "img": "https://images.pexels.com/photos/7210754/pexels-photo-7210754.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+        "id": 4,
+        "nombre": "Pelota con Sonajero",
+        "categoria": "Juguetes",
+        "precio": 3499,
+        "stock": 60,
+        "img": "https://images.pexels.com/photos/7210649/pexels-photo-7210649.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+        "id": 5,
+        "nombre": "Collar Reflectivo M",
+        "categoria": "Accesorios",
+        "precio": 5999,
+        "stock": 25,
+        "img": "https://images.pexels.com/photos/7210652/pexels-photo-7210652.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+        "id": 6,
+        "nombre": "Correa Extensible 5m",
+        "categoria": "Accesorios",
+        "precio": 9999,
+        "stock": 18,
+        "img": "https://images.pexels.com/photos/7210758/pexels-photo-7210758.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+        "id": 7,
+        "nombre": "Shampoo Hipoalergénico 300ml",
+        "categoria": "Higiene",
+        "precio": 5499,
+        "stock": 40,
+        "img": "https://images.pexels.com/photos/7210572/pexels-photo-7210572.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+        "id": 8,
+        "nombre": "Piedras Absorbentes 5kg",
+        "categoria": "Higiene",
+        "precio": 6999,
+        "stock": 22,
+        "img": "https://images.pexels.com/photos/7210531/pexels-photo-7210531.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+        "id": 9,
+        "nombre": "Snack Dental x7",
+        "categoria": "Snacks",
+        "precio": 2899,
+        "stock": 55,
+        "img": "https://images.pexels.com/photos/7210653/pexels-photo-7210653.jpeg?auto=compress&cs=tinysrgb&w=800"
+    },
+    {
+        "id": 10,
+        "nombre": "Premios de Pollo 150g",
+        "categoria": "Snacks",
+        "precio": 3199,
+        "stock": 48,
+        "img": "https://images.pexels.com/photos/5731862/pexels-photo-5731862.jpeg?auto=compress&cs=tinysrgb&w=800"
+    }
+]

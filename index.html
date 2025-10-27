@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>HappyPaws | Proyecto Final - Paula Rodriguez</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="container">
+            <div class="brand">
+                <img src="img/logo.svg" alt="HappyPaws" width="32" height="32" />
+                <strong>HappyPaws</strong>
+                <span class="muted">Petshop para Perros</span>
+            </div>
+            <nav class="actions">
+                <button id="btnCarrito" class="btn">
+                    🛒 Carrito <span id="badgeCarrito" class="badge">0</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Filtros -->
+        <section class="filters">
+            <input id="buscarInput" type="search" placeholder="Buscar productos..." />
+            <select id="categoriaSelect">
+                <option value="__todas__">Todas las categorías</option>
+            </select>
+            <select id="ordenSelect">
+                <option value="relevancia">Ordenar por: Relevancia</option>
+                <option value="precioAsc">Precio: menor a mayor</option>
+                <option value="precioDesc">Precio: mayor a menor</option>
+                <option value="nombreAsc">Nombre: A → Z</option>
+                <option value="nombreDesc">Nombre: Z → A</option>
+            </select>
+            <button id="btnLimpiar" class="btn secondary">Limpiar</button>
+        </section>
+
+        <!-- Grid de productos -->
+        <section id="grid" class="grid"></section>
+
+        <!-- Checkout -->
+        <section class="card">
+            <h3>Finalizar compra</h3>
+            <form id="formCheckout" class="grid-form">
+                <label>
+                    Nombre y apellido
+                    <input name="nombre" required value="Paula Rodriguez" />
+                </label>
+                <label>
+                    Email
+                    <input name="email" type="email" required value="paula@example.com" />
+                </label>
+                <label>
+                    Provincia
+                    <input name="provincia" required value="Tucumán" />
+                </label>
+                <label>
+                    Método de pago
+                    <select name="pago" required>
+                        <option value="efectivo">Efectivo (10% desc.)</option>
+                        <option value="transferencia">Transferencia</option>
+                        <option value="tarjeta">Tarjeta (+5% recargo)</option>
+                    </select>
+                </label>
+                <label>
+                    Envío
+                    <select name="envio" required>
+                        <option value="retiro">Retiro en local ($0)</option>
+                        <option value="domicilio">A domicilio ($3500)</option>
+                    </select>
+                </label>
+                <label class="full">
+                    Observaciones
+                    <input name="obs" placeholder="Horario preferido, referencias, etc." />
+                </label>
+                <div class="actions end full">
+                    <button class="btn primary" type="submit">Confirmar pedido</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <!-- Modal Carrito -->
+    <dialog id="modalCarrito" class="modal">
+        <form method="dialog" class="card">
+            <header class="modal-header">
+                <h3>Tu carrito</h3>
+                <button id="cerrarModal" class="btn icon" aria-label="Cerrar">✕</button>
+            </header>
+            <div id="carritoBody" class="table"></div>
+            <footer class="modal-footer">
+                <button id="btnVaciar" class="btn danger">Vaciar</button>
+                <button class="btn" value="close">Cerrar</button>
+            </footer>
+        </form>
+    </dialog>
+
+    <footer class="footer">
+        <div class="container">
+            <small>Proyecto Final | Hecho por Paula Rodriguez</small>
+        </div>
+    </footer>
+
+    <script defer src="script.js"></script>
+</body>
+
+</html>
